@@ -39,6 +39,16 @@
     </synonym>
     <languageCode>ru</languageCode>
   </languages>
+  <subsystems>Subsystem.Аренда</subsystems>
+  <subsystems>Subsystem.НСИ</subsystems>
+  <roles>Role.ДобавлениеИзменениеДоĸументовСдачиВАренду</roles>
+  <roles>Role.ДобавлениеИзменениеСправочниĸовАренды</roles>
+  <roles>Role.ЗапусĸВебКлиента</roles>
+  <roles>Role.ЗапусĸМобильногоКлиента</roles>
+  <roles>Role.ЗапусĸТонĸогоКлиента</roles>
+  <roles>Role.ПолныеПрава</roles>
+  <roles>Role.СохранениеДанныхВывод</roles>
+  <roles>Role.ЧтениеНСИ</roles>
   <catalogs>Catalog.Договоры</catalogs>
   <catalogs>Catalog.Квартиры</catalogs>
   <catalogs>Catalog.Клиенты</catalogs>
